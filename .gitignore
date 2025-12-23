@@ -1,0 +1,32 @@
+﻿# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.user
+*.userprefs
+*.vcxproj*
+*.VC.db
+*.VC.opendb
+
+# JetBrains Rider/IDEA
+.idea/
+
+# VS Code
+.vscode/
+
+# Xcode
+*.xcodeproj
+*.xcworkspace
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
